@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Hide scrollbar but allow scrolling */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Force CodeMirror to stay inside container */
+.CodeMirror {
+  width: 100% !important;
+  height: 100% !important;
+  font-size: 16px;
+  line-height: 1.6;
+   padding : 15px
+}
+
+/* DO NOT force horizontal scrolling when wrapping */
+.CodeMirror-scroll {
+  overflow-x: hidden !important;
+}
